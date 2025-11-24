@@ -15,15 +15,12 @@ Based on [Terraformer](https://github.com/GoogleCloudPlatform/terraformer) archi
 
 ## Supported Resources
 
-### Currently Implemented (v1.0.0)
+All 15 CrowdStrike resource types are supported:
 
-- **Host Groups** (`crowdstrike_host_group`) ✅
-- **Prevention Policies** (`crowdstrike_prevention_policy_windows`, `crowdstrike_prevention_policy_mac`, `crowdstrike_prevention_policy_linux`) ✅
-- **Sensor Update Policies** (`crowdstrike_sensor_update_policy`) ✅
-- **Content Update Policies** (`crowdstrike_content_update_policy`) ✅
-
-### Planned for Future Releases
-
+- **Host Groups** (`crowdstrike_host_group`)
+- **Prevention Policies** (`crowdstrike_prevention_policy_windows`, `crowdstrike_prevention_policy_mac`, `crowdstrike_prevention_policy_linux`)
+- **Sensor Update Policies** (`crowdstrike_sensor_update_policy`)
+- **Content Update Policies** (`crowdstrike_content_update_policy`)
 - **Sensor Visibility Exclusions** (`crowdstrike_sensor_visibility_exclusion`)
 - **FileVantage (FIM) Policies** (`crowdstrike_filevantage_policy`)
 - **FileVantage Rule Groups** (`crowdstrike_filevantage_rule_group`)
