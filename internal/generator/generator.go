@@ -36,22 +36,21 @@ type GeneratorFactory func(*client.FalconClient) Generator
 
 // Registry of all available generators
 var allGenerators = map[string]GeneratorFactory{
-	"host_groups":             NewHostGroupGenerator,
-	"prevention_policies":     NewPreventionPolicyGenerator,
-	"sensor_update_policies":  NewSensorUpdatePolicyGenerator,
-	"content_update_policies": NewContentUpdatePolicyGenerator,
-	// TODO: Add more generators as they are implemented
-	// "sensor_visibility_exclusions": NewSensorVisibilityExclusionGenerator,
-	// "fim_policies":                 NewFIMPolicyGenerator,
-	// "filevantage_rule_groups":      NewFilevantageRuleGroupGenerator,
-	// "it_automation_tasks":          NewITAutomationTaskGenerator,
-	// "it_automation_task_groups":    NewITAutomationTaskGroupGenerator,
-	// "it_automation_policies":       NewITAutomationPolicyGenerator,
-	// "cloud_aws_accounts":           NewCloudAWSAccountGenerator,
-	// "cloud_azure_tenants":          NewCloudAzureTenantGenerator,
-	// "cloud_security_custom_rules":  NewCloudSecurityCustomRuleGenerator,
-	// "cloud_compliance_frameworks":  NewCloudComplianceFrameworkGenerator,
-	// "cloud_groups":                 NewCloudGroupGenerator,
+	"host_groups":                  NewHostGroupGenerator,
+	"prevention_policies":          NewPreventionPolicyGenerator,
+	"sensor_update_policies":       NewSensorUpdatePolicyGenerator,
+	"content_update_policies":      NewContentUpdatePolicyGenerator,
+	"sensor_visibility_exclusions": NewSensorVisibilityExclusionGenerator,
+	"fim_policies":                 NewFIMPolicyGenerator,
+	"filevantage_rule_groups":      NewFilevantageRuleGroupGenerator,
+	"it_automation_tasks":          NewITAutomationTaskGenerator,
+	"it_automation_task_groups":    NewITAutomationTaskGroupGenerator,
+	"it_automation_policies":       NewITAutomationPolicyGenerator,
+	"cloud_aws_accounts":           NewCloudAWSAccountGenerator,
+	"cloud_azure_tenants":          NewCloudAzureTenantGenerator,
+	"cloud_security_custom_rules":  NewCloudSecurityCustomRuleGenerator,
+	"cloud_compliance_frameworks":  NewCloudComplianceFrameworkGenerator,
+	"cloud_groups":                 NewCloudGroupGenerator,
 }
 
 // GetGenerators returns a map of generators based on the requested resource names
